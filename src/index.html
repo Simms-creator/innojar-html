@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>InnoJar Corporation</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1><strong>InnoJar Corporation</strong></h1>
+    </header>
+
+    <button id="knowMoreBtn">Know How we came About</button>
+
+    <main>
+      <section class="Home">
+        <h2>Welcome onboard</h2>
+        <p>We innovate you with technology and entertainment</p>
+      </section>
+
+      <section class="About">
+        <h2>Know How We Came About</h2>
+        <p>
+          InnoJar is a peaceful cooperation between InnovateX Group and Jargo
+          Entertainment, visualizing the future of the world through countless
+          innovations.
+        </p>
+        <br />
+        <p><strong>Visit our co-web on:</strong></p>
+        <br />
+        <a href="http://acsen.hellofigwebsite.com" target="_blank">ACSEN</a>
+      </section>
+    </main>
+
+    <!-- Credit tag -->
+    <footer class="credit" aria-label="Site credit">
+      Coded by Simms
+    </footer>
+
+    <script>
+      // JavaScript for smooth scrolling
+      document.addEventListener('DOMContentLoaded', () => {
+        const button = document.getElementById('knowMoreBtn');
+        const aboutSection = document.querySelector('.About');
+
+        button.addEventListener('click', () => {
+          aboutSection.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    </script>
+  </body>
+</html>
